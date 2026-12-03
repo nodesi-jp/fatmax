@@ -128,7 +128,7 @@ fatmax が**気づかせます**。人間の無駄時間をゼロに近づける
 ## install
 
 **ハブ**（画面と記録を集める1台）を LAN に1台立て、**見たいマシン**それぞれにウォッチャーを置きます。
-いま配っているのは `0.1.189`、CPU は Linux が amd64 / arm64、macOS は Apple Silicon、Windows は x86_64 です。
+いま配っているのは `0.1.191`、CPU は Linux が amd64 / arm64、macOS は Apple Silicon、Windows は x86_64 です。
 
 ### 見たいマシンは、Claude Code のプラグインで入れられます（macOS / Linux / Windows 共通）
 
