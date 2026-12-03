@@ -1,14 +1,14 @@
 Package: fatmax
-Version: 0.1.184
+Version: 0.1.189
 Architecture: amd64
 Maintainer: fatmax <kouji_morimoto@nodesi.jp>
 Installed-Size: 9084
 Depends: adduser
-Filename: pool/main/f/fatmax/fatmax_0.1.184_amd64.deb
-Size: 2943868
-MD5sum: 45ef1ade63c76028418d53a3ef27b855
-SHA1: f9c9ff1b63d32fc80d2fd2ec3f2097f3995b965c
-SHA256: c968f459b6ab946ef6d84944fa6f485bdd28b25dc67d0f676c7e2b59b734c286
+Filename: pool/main/f/fatmax/fatmax_0.1.189_amd64.deb
+Size: 2943676
+MD5sum: ff59f51a7c3a1fbd493f6bd4ded3dfce
+SHA1: f0af55844c45e5f1525abbaa60d08d2b8c3b5bfc
+SHA256: 118ce8870e9c3cd7eae081f0064b722ce735a047dd5c62be21ce99d69581471b
 Section: utils
 Priority: optional
 Homepage: https://github.com/nodesi-jp/fatmax
